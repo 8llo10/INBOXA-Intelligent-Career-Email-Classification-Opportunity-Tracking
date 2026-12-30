@@ -10,7 +10,7 @@ export function Nav({ name }: { name: string }) {
             <Link href="/" className="nav-brand">
                 <span className="brand-icon">
                     <img
-                        src="/images/hiremail-logo.png"
+                        src="/images/images/hiremail-logo.png"
                         alt="HireMail AI"
                         className="brand-logo-image"
                     />
