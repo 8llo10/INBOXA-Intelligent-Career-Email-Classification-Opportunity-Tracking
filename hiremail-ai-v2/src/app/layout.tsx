@@ -1,5 +1,6 @@
 import "./globals.css";
 import type { Metadata } from "next";
+import BackgroundVideo from "@/components/BackgroundVideo";
 
 export const metadata: Metadata = {
     title: {
@@ -25,35 +26,7 @@ export default function RootLayout({
 
                 <div className="site-background" aria-hidden="true">
 
-                    {/* Laptop / Desktop */}
-                    <video
-                        className="background-video background-desktop"
-                        autoPlay
-                        muted
-                        loop
-                        playsInline
-                        preload="auto"
-                    >
-                        <source
-                            src="/videos/background-desktop.mp4"
-                            type="video/mp4"
-                        />
-                    </video>
-
-                    {/* Mobile */}
-                    <video
-                        className="background-video background-mobile"
-                        autoPlay
-                        muted
-                        loop
-                        playsInline
-                        preload="auto"
-                    >
-                        <source
-                            src="/videos/background-mobile.mp4"
-                            type="video/mp4"
-                        />
-                    </video>
+                    <BackgroundVideo />
 
                     {/* الغباش فوق الفيديو */}
                     <div className="background-blur" />
