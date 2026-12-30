@@ -15,7 +15,7 @@ export default async function Register({
                 {/* Brand */}
                 <div className="auth-brand">
                     <img
-                        src="/images/hiremail-logo.png"
+                        src="/images/images/hiremail-logo.png"
                         alt="HireMail AI"
                         className="auth-logo-image"
                     />
